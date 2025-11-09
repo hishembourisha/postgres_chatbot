@@ -1,0 +1,14 @@
+[project]
+name = "coding-case-hichem"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.117.1",
+    "openai>=1.109.1",
+    "psycopg2>=2.9.10",
+    "pydantic>=2.11.9",
+    "python-dotenv>=1.1.1",
+    "sqlalchemy>=2.0.43",
+]
